@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "551646315172-vb4ct3jq1quotk3fef1u9pbp0ftppk4v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.webuddhist.jonangtaktenling",
+            "certificate_hash": "16f80e21095a12358fdb3b7feafa3b5d48f4fc05"
+          }
+        },
+        {
           "client_id": "551646315172-kfkbg97ojbn7nus3gi2sju0jocnph2mu.apps.googleusercontent.com",
           "client_type": 3
         }
@@ -71,6 +79,138 @@
           "android_info": {
             "package_name": "com.webuddhist.lbdfi",
             "certificate_hash": "1afb4beb08971032f658b39e1668520ccd47de0e"
+          }
+        },
+        {
+          "client_id": "551646315172-kfkbg97ojbn7nus3gi2sju0jocnph2mu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRo5ms8zEQ4qyQlZfyBH3OOe9ajkuDiuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "551646315172-bs4d0b9rejjo5t4e43i7jjjfso22drf7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "551646315172-gqk6dkovt3loao84lhertpoflqkn94d0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "org.pecha.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551646315172:android:8a7a3ec72c73fdf87adc31",
+        "android_client_info": {
+          "package_name": "com.webuddhist.ngondro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "551646315172-5tl74f2utrjeqhkqkiviqc3610j1okgp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.webuddhist.ngondro",
+            "certificate_hash": "e25b5667cd47ac42105bccaaeccdbccc40fdce82"
+          }
+        },
+        {
+          "client_id": "551646315172-kfkbg97ojbn7nus3gi2sju0jocnph2mu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRo5ms8zEQ4qyQlZfyBH3OOe9ajkuDiuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "551646315172-bs4d0b9rejjo5t4e43i7jjjfso22drf7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "551646315172-gqk6dkovt3loao84lhertpoflqkn94d0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "org.pecha.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551646315172:android:34e5012fcb0be8127adc31",
+        "android_client_info": {
+          "package_name": "com.webuddhist.samyetaiwan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "551646315172-75sv591nr7mb5vo7dg7oeo4bra11dtql.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.webuddhist.samyetaiwan",
+            "certificate_hash": "c027507883d2747b921aee368d4b3b2b7c733fd9"
+          }
+        },
+        {
+          "client_id": "551646315172-kfkbg97ojbn7nus3gi2sju0jocnph2mu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRo5ms8zEQ4qyQlZfyBH3OOe9ajkuDiuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "551646315172-bs4d0b9rejjo5t4e43i7jjjfso22drf7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "551646315172-gqk6dkovt3loao84lhertpoflqkn94d0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "org.pecha.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551646315172:android:4f97bedc1817cb847adc31",
+        "android_client_info": {
+          "package_name": "com.webuddhist.yeshekhorlo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "551646315172-tma7jigenv6mmo74j1n6a91funlk3j3s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.webuddhist.yeshekhorlo",
+            "certificate_hash": "8d7826404eab5b372286bbd84dfb9acfb8e7faf0"
           }
         },
         {
